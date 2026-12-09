@@ -1,3 +1,4 @@
+package com.fast.barbershop.clientes.system;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 

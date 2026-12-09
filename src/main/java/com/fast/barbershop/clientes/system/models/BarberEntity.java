@@ -15,19 +15,14 @@ public class BarberEntity {
     private Long id;
 
     @NotBlank 
-    @Column(nullable = false)
-    private String name;
-
-
-    @NotBlank
-    @Column(nullable = false)
-    private String lastName;
+    @Column(name = "nome_completo", nullable = false)
+    private String fullName;
 
     @NotBlank 
     @Column(nullable = false, unique = true)
     private String email;
 
     @NotBlank 
-    @Column(nullable = false, unique = true)
+    @Column(name = "numero_telefone", nullable = false, unique = true)
     private String phoneNumber;
 }

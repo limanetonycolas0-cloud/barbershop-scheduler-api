@@ -20,30 +20,30 @@ public class BarbershopEntity {
     private Long id;
 
     @NotBlank 
-    @Column(nullable = false)
+    @Column(name = "nome_barbearia", nullable = false)
     private String name;
 
     @NotBlank 
-    @Column(nullable = false)
+    @Column(name = "pais", nullable = false)
     @Size(max = 100)
     private String country;
 
     @NotBlank 
-    @Column(nullable = false)
+    @Column(name = "cidade", nullable = false)
     @Size(max = 100)
     private String city;
 
     
-    @Column(nullable = false)
+    @Column(name = "cep_codigo_postal", nullable = false)
     private String zipCode;
 
     @NotBlank 
-    @Column(nullable = false)
+    @Column(name = "horario_abertura", nullable = false)
     @Pattern(regexp = "\\d{5}-?\\d{3}")
     private LocalTime openingTime;
 
     @NotBlank 
-    @Column(nullable = false)
+    @Column(name = "horario_fechamento", nullable = false)
     private LocalTime closingTime;
 
     @NotBlank 
