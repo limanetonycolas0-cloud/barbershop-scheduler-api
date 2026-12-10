@@ -11,8 +11,11 @@ import jakarta.persistence.Id;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
+import jakarta.persistence.Table;
+
 
 @Entity 
+@Table(name = "barbershop")
 public class BarbershopEntity {
     
     @Id 
@@ -50,5 +53,4 @@ public class BarbershopEntity {
     @Column(nullable = false, unique = true)
     @Pattern(regexp = "\\d{14}")
     public String cnpj;
-
 }

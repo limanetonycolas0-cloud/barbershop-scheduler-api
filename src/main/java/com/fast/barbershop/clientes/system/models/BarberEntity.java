@@ -6,8 +6,10 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.persistence.Column;
+import jakarta.persistence.Table;
 
 @Entity 
+@Table(name = "barbers")
 public class BarberEntity {
 
     @Id 

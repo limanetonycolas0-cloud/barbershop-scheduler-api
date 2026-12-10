@@ -6,8 +6,10 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.persistence.Column;
+import jakarta.persistence.Table;
 
 @Entity 
+@Table(name = "clients")
 public class Client {
 
     @Id 
@@ -21,4 +23,8 @@ public class Client {
     @NotBlank
     @Column(name = "numero_telefone", nullable = false)
     private String phoneNumber;
+
+    @NotBlank
+    @Column(name = "email", nullable = false)
+    private String email;
 }
