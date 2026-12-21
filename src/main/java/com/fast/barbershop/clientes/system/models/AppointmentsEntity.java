@@ -11,11 +11,14 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.persistence.Column;
-
+import lombok.Getter;
+import lombok.Setter;
 import java.time.LocalDateTime;
 
 import com.fast.barbershop.clientes.system.dto.AppointmentStatus;
 
+@Getter
+@Setter
 @Entity
 @Table(name = "appointments")
 public class AppointmentsEntity {

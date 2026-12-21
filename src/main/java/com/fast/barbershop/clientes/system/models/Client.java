@@ -7,7 +7,10 @@ import jakarta.persistence.Id;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.persistence.Column;
 import jakarta.persistence.Table;
-
+import lombok.Getter;
+import lombok.Setter;
+@Getter
+@Setter
 @Entity 
 @Table(name = "clients")
 public class Client {
